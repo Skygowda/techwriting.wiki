@@ -19,7 +19,7 @@
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=fSbxU8xmPCo"> 
-       <img src="https://img.youtube.com/vi/fSbxU8xmPCo">
+       <img src="https://img.youtube.com/vi/fSbxU8xmPCo/0.jpg" style="width:100%;">
      </a>
 </div>
 
